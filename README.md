@@ -6,7 +6,7 @@
 
 ![Platform](https://img.shields.io/badge/platform-macOS%2013%2B%20(Apple%20Silicon)-000000?logo=apple&logoColor=white)
 ![Protocols](https://img.shields.io/badge/VPN-OpenVPN%20%2B%20SoftEther%20%2B%20SSTP-blue)
-![Version](https://img.shields.io/badge/version-2.3.8-success)
+![Version](https://img.shields.io/badge/version-2.3.9-success)
 
 <a href="../../releases/latest">
   <img alt="Pobierz .dmg"
