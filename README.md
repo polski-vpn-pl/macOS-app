@@ -93,7 +93,7 @@ Potem uruchom aplikację normalnie.
 
 | Element | Wymaganie |
 |---|---|
-| System | macOS 13 (Ventura) lub nowszy |
+| System | macOS 14 (Sonoma) lub nowszy |
 | Architektura | **Apple Silicon (arm64)** - M1, M2, M3, M4, M5… *(wersja dla Maków Intel - planowana)* |
 | Uprawnienia | Jednorazowo hasło administratora (instalacja usługi pomocniczej) |
 | Sieć | Dostęp do internetu + aktywne konto na [polski-vpn.pl](https://polski-vpn.pl/) |
